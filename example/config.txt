@@ -1,0 +1,2 @@
+Prefix plugins/SynAssayQuantify/example
+Plugin SynAssayQuantify inputfile parameters.synassay.txt outputfile alpha_syn_assay.tsv

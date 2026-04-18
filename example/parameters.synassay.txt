@@ -1,0 +1,6 @@
+input	demo_elisa.csv
+lod	50
+loq	100
+units	pg/mL
+matrix	CSF
+cv_cutoff	20
