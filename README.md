@@ -40,7 +40,11 @@ CTRL_001,72,6.4
 sample  detected  concentration  units  matrix  qc_flag
 PD_001  1         1842.0         pg/mL  CSF     PASS
 PD_002  1         2110.0         pg/mL  CSF     PASS
-CTRL_001 0        72.0           pg/mL  CSF     BELOW_LOQ
+CTRL_001 1        72.0           pg/mL  CSF     BELOW_LOQ
 ```
 
 `qc_flag` ∈ {`PASS`, `BELOW_LOD`, `BELOW_LOQ`, `HIGH_CV`, `NA`}.
+
+`detected` reflects only the LOD comparison (`concentration >= lod`); it is set independently
+of `qc_flag`, so a sample can be `detected = 1` while still carrying a `BELOW_LOQ`,
+`HIGH_CV`, or even `PASS`-adjacent flag from the LOQ/CV checks.
